@@ -3,7 +3,12 @@
 </div>
 
 ## Installing
+* [[Installing for development]]
 
 ## Usage
+* [[Using the player]]
+* [[Embed Parameters]]
 
 ## Plugins
+* [[Built in Plugins]]
+* [[External Plugins]]
