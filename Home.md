@@ -9,6 +9,7 @@ This is the official documentation for **Clappr**, the extensible media player f
 **Clappr** is under *heavy* development but production-ready. Feel free to open issues and send us pull requests.
 
 ## Installing
+* [[Supported formats]]
 * [[Installing for development]]
 
 ## Usage
