@@ -5,8 +5,8 @@
 [![Build Status](https://travis-ci.org/clappr/clappr.svg?branch=master)](https://travis-ci.org/globocom/clappr)
 [![Dependency Status](https://gemnasium.com/globocom/clappr.svg)](https://gemnasium.com/globocom/clappr)
 
-This is the official documentation for Clappr, the extensible media player for the web.
-Clappr is under *heavy* development but production-ready. Feel free to open issues and send us pull requests.
+This is the official documentation for **Clappr**, the extensible media player for the web.
+**Clappr** is under *heavy* development but production-ready. Feel free to open issues and send us pull requests.
 
 ## Installing
 * [[Installing for development]]
