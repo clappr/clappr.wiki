@@ -1,0 +1,1 @@
+[Clappr Plugin Generator](https://github.com/clappr/generator-clappr-plugin)
