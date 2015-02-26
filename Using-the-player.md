@@ -13,3 +13,5 @@ Now, create the player:
   </script>
 </body>
 ```
+
+To learn more about what options you can pass to a player instance, check the [[Embed Parameters]] section.
