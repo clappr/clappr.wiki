@@ -7,46 +7,16 @@ var player = new Clappr.Player({
 });
 ```
 
-##### Player Size
-You can set the player size setting `width` and `height` parameters.
-
-##### Auto Play
-Add `autoPlay: true` if you want the video to automatic play after page load.
-
-##### Auto Play when Visible
-If you want to play the video when it appears partially on screen, set `autoPlayVisible: 'partial'`. In case you want the player to play when it is full visible, `autoPlayVisible: 'full'`.
-
-##### Chromeless
-Add `chromeless: 'true'` if you want the player to act in chromeless mode.
-
-##### Mute
-Add `mute: true` if you want to start player with no sound.
-
-##### Configuration persistance
-Add `persistConfig: false` if you don't want to persist player's volume through your videos, by **default it saves**. These configuration are being saved at user's browser ([through localStorage](http://diveintohtml5.info/storage.html)).
-
-##### Preload
-In case you're loading a on demand video (mp4), it's possible to define the way the video will be preloaded according to [preload](http://www.stevesouders.com/blog/2013/04/12/html5-video-preload/) attribute options. Add `preload: <type>` on embed parameters. By default, Clappr will try to download only video metadata (`preload: 'metadata'`).
-
-##### Control bar colors
-Customize control bar colors adding `mediacontrol` hash. Example:
-
-```javascript
-  var player = new Clappr.Player({
-    source: "http://your.video/here.mp4",
-    mediacontrol: {seekbar: "#E113D3", buttons: "#66B2FF"}
-  });
-```
-Result:
-
-![Clappr with modified media control colors](https://s3.amazonaws.com/cdn.clappr.io/screenshot.png)
-
-I'm sure you can do better than me.
-
-##### Media Control Auto Hide
-
-If you want to disable media control auto hide, add `hideMediaControl: false` in your embed parameters.
-
-##### Hide Volume Bar
-
-When embedded with width less than 320, volume bars are hidden. You can force this behavior for all sizes by adding `hideVolumeBar: true`.
+Parameter         |   Type  |  Default |                          Discussion                           |
+------------------|---------|----------|---------------------------------------------------------------|
+`autoPlay`        | Boolean |          |`true` if video should automatically play after page load      |
+`autoPlayVisible` | Boolean |          |`partial` if video should play automatically when it is partially appearing on the screen. `full` to auto play only when it is full visible                              |
+`chromeless`      | Boolean |  `false` |`true` if you want the player to act in chromeless mode.       |
+`height`          | Integer |          |                                                               |
+`hideMediaControl`| Boolean |  `true`  |`false` to disable media control auto hide                     |
+`hideVolumeBar`   | Boolean |  `false` |`true` to hide volume bars                                     |
+`mediacontrol`    | Object  |          |you can customize control bar colors adding the `mediacontrol` hash, eg: `mediacontrol: {seekbar: "#E113D3", buttons: "#66B2FF"}`                                     |
+`mute`            | Boolean |  `false` |`true` if you want to start player with no sound               |
+`persistConfig`   | Boolean |  `true`  |`false` if you don't want to persist player's volume through your videos, by **default it saves**. These configuration are being saved at user's browser ([through localStorage](http://diveintohtml5.info/storage.html)).                                                |
+`preload`         | String  |          |In case you're loading a on demand video (mp4), it's possible to define the way the video will be preloaded according to [preload](http://www.stevesouders.com/blog/2013/04/12/html5-video-preload/) attribute options. Add `preload: <type>` on embed parameters. By default, Clappr will try to download only video metadata (`preload: 'metadata'`).                                                                                          |
+`width`           | Integer |          |                                                               |
