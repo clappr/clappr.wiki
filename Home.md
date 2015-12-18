@@ -16,6 +16,12 @@ This is the official documentation for **Clappr**, the extensible media player f
 * [[Using the player]]
 * [[Embed parameters]]
 
+## Architecture
+* [[Architecture]]
+
+## Tutorials
+* __*Soon*__
+
 ## Plugins
 * [[Built in plugins]]
 * [[External plugins]]
