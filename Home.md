@@ -20,7 +20,7 @@ This is the official documentation for **Clappr**, the extensible media player f
 * [[Architecture]]
 
 ## Tutorials
-* __*Soon*__
+* [[Our first plugin]]
 
 ## Plugins
 * [[Built in plugins]]
