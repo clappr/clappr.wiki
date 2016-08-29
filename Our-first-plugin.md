@@ -121,7 +121,7 @@ Here we have the complete example code:
         source: "http://clips.vorwaerts-gmbh.de/big_buck_bunny.mp4",
         poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/HelloWorld.svg/512px-HelloWorld.svg.png",
         parentId: "#player",
-        plugins: { container: [HelloWorld] }
+        plugins: [HelloWorld]
       });
     </script>
   </body>
