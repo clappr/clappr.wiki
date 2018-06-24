@@ -13,7 +13,7 @@ But before we start to create these plugins, we should understand the basics [be
 * [Container](https://github.com/clappr/clappr/blob/master/src/components/container/container.js) - a wrapper around the playback, sometimes it can be seen as just as a delegator, but you can use it to build some plugins that can be agnostic of playback's kind.
 * [Playback](https://github.com/clappr/clappr/blob/master/src/base/playback.js) - an abstraction that actually plays the media, it might use: video tag, MSE and flash to achieve this.
 
-![alt](http://s28.postimg.org/klem5xtz1/Screen_Shot_2015_10_16_at_9_36_23_AM.png)
+![alt](https://raw.githubusercontent.com/wiki/clappr/clappr-docs/main_classes_picture.png)
 
 And you can create plugins around these abstractions, here's the kinds of plugins you can do:
 
